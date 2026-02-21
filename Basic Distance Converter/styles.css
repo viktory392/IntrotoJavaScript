@@ -1,32 +1,47 @@
+/* ==========================================================================
+   Base Styles & Typography
+   ========================================================================== */
+
+/* Reset default margins and padding for common block elements */
 h1, h2, p {
 	margin: 0;
 	padding: 0;
 }
 
+/* Set global body styles including default text color and font */
 body {
 	color:#333;
 	font-family: 'PT Sans', sans-serif;
 	padding:50px 0;
 }
 
+/* Apply Oswald font to all heading levels */
 h1, h2, h3, h4 {
 	font-family: 'Oswald', sans-serif;
 }
 
+/* Main page title styling */
 h1 {
 	text-align:center;
 	margin-bottom: 1em;
 	text-transform:uppercase;
 }
 
+/* Subheading font size */
 h2 {
 	font-size:130%;
 }
 
+/* Utility class for light blue/grey text color */
 .invisible {
 	color:#AABCCC;
 }
 
+/* ==========================================================================
+   Layout Containers
+   ========================================================================== */
+
+/* Main content wrapper with fixed width and auto-centering */
 .container {
 	width:700px;
 	margin:auto;
@@ -34,48 +49,56 @@ h2 {
 	text-align:center;
 }
 
+/* Top section background color (Light Green) */
 .top {
 	background:#EBF6BE;
 }
 
+/* Bottom section background color (Light Blue/Grey) */
 .bottom {
 	background:#AABCCC;
 }
 
+/* Standard paragraph spacing */
 p {
 	margin-bottom:1em;
 }
 
-/* Forms
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
+/* ==========================================================================
+   Forms
+   ========================================================================== */
 
+/* Standard text input styling */
 input[type="text"] {
   height: 38px;
-  padding: 6px 10px; /* The 6px vertically centers text on FF, ignored by Webkit */
+  padding: 6px 10px; /* Vertical padding helps centering in Firefox */
   background-color: #fff;
   border: 1px solid #D1D1D1;
   border-radius: 4px;
   box-shadow: none;
-  box-sizing: border-box; 
+  box-sizing: border-box; /* Ensures padding doesn't affect total width */
   text-align:center;
   width:80px;
  }
 
+/* Blue border highlight when a text input is clicked/focused */
 input[type="text"]:focus{
   border: 1px solid #33C3F0;
   outline: 0; 
 }
   
+/* Form labels styling */
 label {
   display: block;
   margin-bottom: .5rem;
   font-weight: 600; 
 }
 
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
 
-
-/* Buttons
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
+/* Default button styles for various element types */
 .button,
 button,
 input[type="submit"],
@@ -97,7 +120,10 @@ input[type="button"] {
   border-radius: 4px;
   border: 1px solid #bbb;
   cursor: pointer;
-  box-sizing: border-box; }
+  box-sizing: border-box; 
+}
+
+/* Hover and Focus states for standard buttons */
 .button:hover,
 button:hover,
 input[type="submit"]:hover,
@@ -110,7 +136,10 @@ input[type="reset"]:focus,
 input[type="button"]:focus {
   color: #333;
   border-color: #888;
-  outline: 0; }
+  outline: 0; 
+}
+
+/* Primary Button style (Blue background with white text) */
 .button.button-primary,
 button.button-primary,
 input[type="submit"].button-primary,
@@ -118,7 +147,10 @@ input[type="reset"].button-primary,
 input[type="button"].button-primary {
   color: #FFF;
   background-color: #33C3F0;
-  border-color: #33C3F0; }
+  border-color: #33C3F0; 
+}
+
+/* Hover and Focus states for the Primary Button (Darker blue) */
 .button.button-primary:hover,
 button.button-primary:hover,
 input[type="submit"].button-primary:hover,
@@ -131,4 +163,5 @@ input[type="reset"].button-primary:focus,
 input[type="button"].button-primary:focus {
   color: #FFF;
   background-color: #1EAEDB;
-  border-color: #1EAEDB; }
+  border-color: #1EAEDB; 
+}

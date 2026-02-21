@@ -1,43 +1,43 @@
-<!doctype html>
-<html>
+<!-- 
+  Written by Vik Sinha
+  Cleaned up by Gemini
+-->
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<title>Miles to Kilometers Converter</title>
-	
-	<!--/ /-------- Normalize CSS --------/ /-->
-	<link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
-	
-	<!--/ /-------- Google Fonts --------/ /-->
-	<link href="https://fonts.googleapis.com/css?family=Oswald|PT+Sans&display=swap" rel="stylesheet">
-	
-	<!--/ /-------- My Styles --------/ /-->
-	<link href="styles.css" rel="stylesheet">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distance Converter</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-	<h1>Miles to Kilometers Converter</h1>
-    
-    <div class="container top">
-    	<p>Type in a number of miles and click the button to convert the distance to kilometers.</p>
+    <div class="container">
+        <h1>Distance Converter</h1>
         
-        <form method="post" action="somephpfile.php" id="convert">
-        
-        	<input type="text" name="distance" id="distance" placeholder="distance">
-            <input type="submit" name="convertdist" value="Convert Distance">
-        
-        </form>
+        <section class="top">
+            <h2>Convert Miles</h2>
+            <p>Enter the distance in miles below to see the metric equivalent.</p>
+            
+            <label for="user-input">Miles:</label>
+            <input type="text" id="user-input" placeholder="e.g. 10">
+            
+            <div style="margin-top: 20px;">
+                <button class="button-primary" id="submit-btn">Convert to KM</button>
+            </div>
+        </section>
+
+        <section class="bottom">
+            <h2>Kilometers</h2>
+            <p>The result will appear here after you click convert.</p>
+            <p class="invisible">Note: 1 mile is approx 1.61 km</p>
+        </section>
     </div>
-    <div class="container bottom" id="answer">
-    	<h2 class="invisible">Answer goes here</h2>
-    </div>
-	<script>
-		document.getElementById('convert').addEventListener(submit, function(event){
-			event.preventDefault();
-			var distance = document.getElementById('distance').value;
-			alert(distacne);
-		})
-	</script>
+
+    <script src="script.js"></script>
 </body>
 </html>
